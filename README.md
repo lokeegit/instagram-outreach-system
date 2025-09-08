@@ -2,9 +2,6 @@
 
 A desktop application built with Python and PyQt5 to automate Instagram direct messaging for outreach. This tool finds potential leads by searching for a specific hashtag, filters them based on their follower count, and sends them a personalized message from a list of customizable templates.
 
-![App Screenshot](https://i.imgur.com/placeholder.png)
-*(**Note**: Replace the link above with a screenshot of the application running.)*
-
 ---
 
 ## Features
@@ -115,6 +112,3 @@ The developer assumes no liability for any consequences that may arise from the 
 
 ---
 
-## License
-
-This project is licensed under the MIT License. See the `LICENSE` file for more details.
