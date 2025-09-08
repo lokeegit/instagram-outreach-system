@@ -1,121 +1,120 @@
-```markdown
-# 📸 Instagram Outreach System  
+# Instagram Outreach Automator
 
-Automate Instagram outreach to potential clients or partners with customizable messaging, follower filters, and a modern PyQt5 GUI.  
-This tool helps you **log in, search by hashtags, filter users by follower count, and send automated personalized messages** using the [instagrapi](https://github.com/adw0rd/instagrapi) library.  
+A desktop application built with Python and PyQt5 to automate Instagram direct messaging for outreach. This tool finds potential leads by searching for a specific hashtag, filters them based on their follower count, and sends them a personalized message from a list of customizable templates.
 
-🔗 **GitHub Repo:** [instagram-outreach-system](https://github.com/lokeegit/instagram-outreach-system.git)
-
----
-
-## ✨ Features  
-
-- 🔐 **Secure Login** — Login with your Instagram credentials via GUI.  
-- 🏷 **Hashtag Targeting** — Search posts by a specific hashtag.  
-- 👥 **Follower Filtering** — Only message users above a custom follower threshold.  
-- 💬 **Message Templates** — Create, edit, and store multiple message templates. Supports `{name}` placeholder for dynamic personalization.  
-- 📊 **Progress Tracking** — Visual progress bar and detailed activity log.  
-- 🚦 **Rate Limit Handling** — Smart delays and error handling to avoid bans.  
-- 🛑 **Stop Anytime** — Cancel automation mid-run with a single click.  
+![App Screenshot](https://i.imgur.com/placeholder.png)
+*(**Note**: Replace the link above with a screenshot of the application running.)*
 
 ---
 
-## 📂 Project Structure  
+## Features
 
-```
-
-instagram-outreach-system/
-│
-├── main.py               # Main PyQt5 app with automation logic
-├── requirements.txt      # Python dependencies
-└── README.md             # Documentation (this file)
-
-````
-
----
-
-## ⚡ Installation  
-
-1. **Clone the repository**  
-```bash
-git clone https://github.com/lokeegit/instagram-outreach-system.git
-cd instagram-outreach-system
-````
-
-2. **Set up a virtual environment (recommended)**
-
-```bash
-python -m venv venv
-source venv/bin/activate   # On Linux/Mac
-venv\Scripts\activate      # On Windows
-```
-
-3. **Install dependencies**
-
-```bash
-pip install -r requirements.txt
-```
+-   **Graphical User Interface (GUI):** A clean and easy-to-use interface built with PyQt5.
+-   **Hashtag Targeting:** Finds users who have recently posted using a specific hashtag.
+-   **Follower Filtering:** Only sends messages to users who meet a minimum follower threshold.
+-   **Customizable Message Templates:**
+    -   Create, save, and switch between multiple message templates.
+    -   Use the `{name}` placeholder to automatically insert the recipient's username for personalization.
+-   **Controlled Outreach:** Specify the exact number of messages you want to send in a session.
+-   **Real-time Logging:** An activity log displays the bot's actions, successes, and errors in real-time with timestamps.
+-   **Progress Tracking:** A progress bar shows the status of the current outreach campaign.
+-   **Safe Operation:**
+    -   Includes randomized delays between actions to mimic human behavior and reduce the risk of detection.
+    -   Handles common API errors and pauses execution when rate-limited by Instagram.
+    -   Ability to safely stop the automation at any time with a confirmation prompt.
 
 ---
 
-## ▶️ Usage
+## Tech Stack
 
-Run the application:
-
-```bash
-python main.py
-```
-
-### Steps:
-
-1. Enter your **Instagram username & password**.
-2. Provide a **target hashtag** (e.g., `clothingbrand`).
-3. Set the **minimum follower threshold** (e.g., `40,000`).
-4. Choose the **number of messages** to send.
-5. Edit or add **message templates**. Use `{name}` to personalize messages.
-6. Click **Start Automation** and let the tool handle the rest! 🚀
+-   **Python 3**
+-   **PyQt5:** For the graphical user interface.
+-   **instagrapi:** A powerful library for interacting with the Instagram private API.
 
 ---
 
-## 📜 Example Message Templates
+## ⚠️ Important Disclaimer
 
-```text
-Hey {name}, noticed your store and had a quick idea — I help brands like yours turn Instagram traffic into real e-commerce sales. Would love to show you how.
-```
+**Use this tool at your own risk.** Automating interactions on Instagram is against their [Terms of Service](https://help.instagram.com/581066165581870). Using this script can result in your account being temporarily restricted, action-blocked, or permanently banned. It is highly recommended to:
 
-```text
-Hi {name}, loved your page. Just wondering — do you have plans for an online store? I build slick e-commerce sites that convert.
-```
+-   Use this tool with a secondary or "burner" account, not your primary one.
+-   Start with a low number of messages and long delays to warm up the account.
+-   Avoid running the tool for extended periods.
 
----
-
-## ⚠️ Disclaimer
-
-This project is for **educational purposes only**.
-Automating Instagram interactions can violate [Instagram’s Terms of Service](https://help.instagram.com/581066165581870).
-Use responsibly and at your own risk.
+The developer assumes no liability for any consequences that may arise from the use of this software.
 
 ---
 
-## 💡 Future Enhancements
+## Setup and Installation
 
-* [ ] Save/load templates from file
-* [ ] Dashboard with analytics
-* [ ] Multi-account support
-* [ ] Cloud deployment option
+### Prerequisites
+
+-   Python 3.8 or newer
+-   `pip` (Python package installer)
+
+### Installation Steps
+
+1.  **Clone the repository:**
+    ```bash
+    git clone [https://github.com/your-username/your-repository-name.git](https://github.com/your-username/your-repository-name.git)
+    cd your-repository-name
+    ```
+
+2.  **Create and activate a virtual environment (recommended):**
+    -   On Windows:
+        ```bash
+        python -m venv venv
+        .\venv\Scripts\activate
+        ```
+    -   On macOS/Linux:
+        ```bash
+        python3 -m venv venv
+        source venv/bin/activate
+        ```
+
+3.  **Install the required packages:**
+    Create a file named `requirements.txt` in the project directory and add the following lines:
+    ```
+    PyQt5
+    instagrapi
+    ```
+    Then, run the following command to install the dependencies:
+    ```bash
+    pip install -r requirements.txt
+    ```
 
 ---
 
-## 🤝 Contributing
+## How to Use
 
-Pull requests are welcome! For major changes, please open an issue first to discuss what you’d like to improve.
+1.  **Run the application:**
+    ```bash
+    python instaoutreach.py
+    ```
+
+2.  **Enter Your Credentials:**
+    -   Fill in your Instagram **Username** and **Password**.
+
+3.  **Configure Target Settings:**
+    -   **Target Hashtag:** Enter the hashtag you want to target (without the `#`).
+    -   **Minimum Followers:** Set the minimum number of followers a user must have to receive a message.
+    -   **Number of Messages to Send:** Specify the maximum number of DMs the bot should send in the session.
+
+4.  **Manage Message Templates:**
+    -   Use the dropdown menu to select a template.
+    -   Edit the text in the message box. Use `{name}` where you want the user's username to appear.
+    -   Click **Save Template** to update the currently selected template.
+    -   To add a new one, type your message and click **Add Template**.
+
+5.  **Start the Automation:**
+    -   Click the green **Start Automation** button.
+    -   Monitor the **Activity Log** to see the bot's progress.
+
+6.  **Stop the Automation:**
+    -   Click the red **Stop** button at any time to gracefully halt the process. The bot will finish its current action before stopping.
 
 ---
 
-## 📧 Author
+## License
 
-👤 **Thirulokesh A**
-🔗 [GitHub](https://github.com/lokeegit)
-
-```
-```
+This project is licensed under the MIT License. See the `LICENSE` file for more details.
